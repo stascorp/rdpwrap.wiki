@@ -1,1 +1,1 @@
-Welcome to the rdpwrap wiki! [Translate this page](multilang.space)
+Welcome to the rdpwrap wiki! [Translate this page](http://multilang.space)
